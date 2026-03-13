@@ -50,6 +50,8 @@ namespace PraktikumADO
             {
                 Koneksi();
                 conn.Open();
+
+                string query = "SELECT COUNT(*) FROM Mahasiswa";
             }
             catch (Exception ex)
             {
