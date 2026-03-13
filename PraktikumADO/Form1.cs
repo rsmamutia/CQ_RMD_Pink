@@ -1,4 +1,5 @@
-﻿using System;
+﻿//Praktikum ADO.NET PABD
+using System;
 using System.Data.SqlClient;
 using System.Collections.Generic;
 using System.ComponentModel;
