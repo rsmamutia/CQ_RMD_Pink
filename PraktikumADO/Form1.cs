@@ -115,23 +115,25 @@ namespace PraktikumADO
 
         private void btnHitungDosen_Click(object sender, EventArgs e)
         {
-            Koneksi();
-            conn.Open();
+            try
+            {
+                Koneksi();
+                conn.Open();
 
-            string query = "SELECT COUNT(*) FROM Mahasiswa";
+                string query = "SELECT COUNT(*) FROM Dosen";
 
-            cmd = new SqlCommand(query, conn);
+                cmd = new SqlCommand(query, conn);
 
-            int jumlah = (int)cmd.ExecuteScalar();
+                int jumlah = (int)cmd.ExecuteScalar();
 
-            txtHasil.Text = jumlah.ToString();
+                txtHasil.Text = jumlah.ToString();
 
-            conn.Close();
-        }
+                conn.Close();
+            }
             catch (Exception ex)
             {
                 MessageBox.Show(ex.Message);
             }
-}
+        }
     }
 }
